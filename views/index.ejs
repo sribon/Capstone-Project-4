@@ -1,0 +1,124 @@
+<%- include("partials/header.ejs") %>
+
+<div class="pricing-header p-3 pb-md-4 mx-auto text-center">
+    <h1 class="display-4 fw-normal text-body-emphasis title">Get your joke 😂</h1>
+</div>
+
+<form action="/submit" method="POST">
+
+    <div class="pricing-header p-3 pb-md-4 mx-auto text-center"> 
+        <label for="firstName" class="form-label"><strong>Enter your name</strong></label> 
+        <input type="text" class="form-control" name="name" placeholder="First name" required>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-3 mb-3 text-center">
+        <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm border-primary">
+                <div class="card-header py-3 text-bg-primary border-primary">
+                    <h4 class="my-0 fw-normal">Category</h4>
+                    <small>Select category / categories</small>
+                </div>
+                <div class="card-body">
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="checkbox" name="category"
+                            value="Programming">Programming
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="checkbox" name="category"
+                            value="Miscellaneous">Misc
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="checkbox" name="category"
+                            value="Dark">Dark
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="checkbox" name="category"
+                            value="Pun">Pun
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="checkbox" name="category"
+                            value="Spooky">Spooky
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="checkbox" name="category"
+                            value="Christmas">Christmas
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm">
+                <div class="card-header py-3">
+                    <h4 class="my-0 fw-normal">Language</h4>
+                    <small>Select language</small>
+                </div>
+                <div class="card-body">
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="radio" name="lang"
+                            id="lang" value="cs">Czech
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="radio" name="lang"
+                            id="lang" value="de">German
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="radio" name="lang"
+                            id="lang" value="en">English
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="radio" name="lang"
+                            id="lang" value="es">Spanish
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="radio" name="lang"
+                            id="lang" value="fr">French
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="radio" name="lang"
+                            id="lang" value="pt">Portuguese
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card mb-4 rounded-3 shadow-sm border-primary">
+                <div class="card-header py-3 text-bg-primary border-primary">
+                    <h4 class="my-0 fw-normal">Blacklist</h4>
+                    <small>Select flags to blacklist</small>
+                </div>
+                <div class="card-body">
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="checkbox" name="blacklist"
+                            value="nsfw">NSFW
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="checkbox" name="blacklist"
+                            value="religious">Religious
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="checkbox" name="blacklist"
+                            value="political">Political
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="checkbox" name="blacklist"
+                            value="racist">Racist
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="checkbox" name="blacklist"
+                            value="sexist">Sexist
+                    </label>
+                    <label class="list-group-item d-flex gap-2">
+                        <input class="form-check-input flex-shrink-0" type="checkbox" name="blacklist"
+                            value="explicit">Explicit
+                    </label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <input class="w-100 btn btn-primary btn-lg" type="submit" value="Get joke" />
+</form>
+
+<%- include("partials/footer.ejs") %>

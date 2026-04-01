@@ -1,0 +1,69 @@
+<%- include("partials/header.ejs") %>
+
+<h2 style="text-align: center;" class="mb-4 title"><strong>ABOUT THIS PROJECT</strong></h2>
+
+<p style="text-align: center;">This project is a web application built using Node.js and Express.js that integrates a public API to deliver dynamic content to users.
+     The main purpose of the app is to generate jokes based on user input, providing a fun and interactive experience.</p>
+
+<p style="text-align: center;">The application uses the <a href="https://sv443.net/jokeapi/v2/" target="_blank">JokeAPI</a>, a free and CORS-enabled API, to fetch jokes 
+    in real time. Users can personalize their experience by entering their name, selecting one or multiple joke categories, choosing the preferred language, and applying 
+    content filters through blacklist flags. The app then retrieves a joke from the API and displays it in a user-friendly format.</p>
+
+<h3 class="title">Objectives</h3>
+<p>The main goals of this project were:</p>
+<ul>
+    <li>To understand how to integrate a public API into a web application.</li>
+    <li>To gain practical experience with <strong>Express.js</strong> for server-side development.</li>
+    <li>To learn how to use <strong>Axios</strong> to handle HTTP requests and responses.</li>
+    <li>To manipulate and display external data dynamically using <strong>EJS templating</strong>.</li>
+    <li>To improve front-end and back-end interaction in a full-stack environment.</li>
+</ul>
+
+
+<h3 class="title">Requirements</h3>
+<p>To complete this project, the following requirements were implemented:</p>
+
+<h5>1. API Integration</h5>
+<ul>
+    <li>The application connects to the JokeAPI using Axios and retrieves jokes through a GET request based on user-selected parameters such as category, language, and blacklist 
+        filters.</li>
+</ul>
+
+<h5>2. Project Setup</h5>
+<ul>
+    <li>A structured Node.js project was created using Express.js, with EJS as the templating engine for rendering dynamic content.</li>
+</ul>
+
+<h5>3. User Interaction</h5>
+<p>The interface allows users to:</p>
+<ul>
+    <li>Enter their name.</li>
+    <li>Select one or multiple joke categories.</li>
+    <li>Choose a language.</li>
+    <li>Filter out specific types of content using blacklist flags (e.g., NSFW, religious, political).</li>
+</ul>
+
+<h5>4. Data Presentation</h5>
+<ul>
+    <li>Retrieved jokes are formatted and displayed clearly, handling both single-line and two-part jokes.</li>
+</ul>
+
+<h5>5. Error Handling</h5>
+<ul>
+    <li>Basic error handling is implemented to manage failed API requests and provide feedback to the user.</li>
+</ul>
+
+<h5>6. Code Organization</h5>
+<ul>
+    <li>The project follows a clean structure and includes comments to explain key logic.</li>
+</ul>
+
+<h3>Additional Features</h3>
+<ul>
+    <li>Support for multiple category selection.</li>
+    <li>Content filtering using blacklist flags.</li>
+    <li>Personalized joke messages using the user's name.</li>
+    <li>Randomized visual elements (e.g., images) for improved user experience.</li>
+</ul>
+
+<%- include("partials/footer.ejs") %>
